@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3003 条
-# 最终生效规则: 238707 条
-# 更新时间: 2026-11-28 12:46:15 UTC
+# 自动剔除冲突/白名单: 3002 条
+# 最终生效规则: 238708 条
+# 更新时间: 2026-11-29 13:00:26 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -18228,6 +18228,7 @@ payload:
   - '+.lreprx-server.anyclip.com'
   - '+.marketplace.anyclip.com'
   - '+.player.anyclip.com'
+  - '+.trafficmanager.anyclip.com'
   - '+.stape.anydb.com'
   - '+.anydebrid.com'
   - '+.ad-wa.anydesk.com'
