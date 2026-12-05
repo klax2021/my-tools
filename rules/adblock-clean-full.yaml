@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3002 条
-# 最终生效规则: 238708 条
-# 更新时间: 2026-12-04 05:00:29 UTC
+# 自动剔除冲突/白名单: 3001 条
+# 最终生效规则: 238709 条
+# 更新时间: 2026-12-05 13:00:41 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -136010,6 +136010,7 @@ payload:
   - '+.stats.mm-germany.com'
   - '+.wctr.mm-germany.com'
   - '+.sst.mm-india.in'
+  - '+.mm-syringe.com'
   - '+.wdss.mm-tag.dk'
   - '+.mm-umami.netlify.app'
   - '+.mm-uxrv.com'

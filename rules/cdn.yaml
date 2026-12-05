@@ -1,18 +1,18 @@
 # CDN 域名集合 (来自于 skk.moe)
-# 最终条数: 4699 条
+# 最终条数: 4701 条
 # ----------------------------------------
 payload:
   #########################################
   # Sukka's Ruleset - CDN Domains
-  # Last Updated: 2026-12-02T05:29:19.412Z
-  # Size: 4699
+  # Last Updated: 2026-12-05T06:56:41.931Z
+  # Size: 4701
   # License: AGPL 3.0
   # Homepage: https://ruleset.skk.moe
   # GitHub: https://github.com/SukkaW/Surge
   #
   # This file contains object storage and static assets CDN domains.
   #
-  # $content-hash-v1$:oRJ2snQEEnZjTx49gMr5LlPUrFZ5Hcwn3ZNtyY7HNcA$
+  # $content-hash-v1$:KP6Jj08UbgPFn97NWzrtEt-83dwcj1TEtZnywppNis4$
   #########################################
   - '7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe'
   - '0x0.st'
@@ -2628,6 +2628,7 @@ payload:
   - 'imageio.forbes.com'
   - '+.images-dnxlive.com'
   - '+.images.androeed.ru'
+  - 'images.barrons.com'
   - 'images.g2crowd.com'
   - 'images.moegoat.com'
   - 'images.samsung.com'
@@ -3928,6 +3929,7 @@ payload:
   - 'creator-image.javhd.com'
   - 'cw-image-resizer.cwg.tw'
   - 'dd.blackhawknetwork.com'
+  - 'digitalassets.tesla.com'
   - 'dlstats.izzyondroid.org'
   - 'doujin-assets.dmm.co.jp'
   - 'eaassets-a.akamaihd.net'
