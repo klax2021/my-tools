@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3001 条
-# 最终生效规则: 238709 条
-# 更新时间: 2026-12-10 19:19:56 UTC
+# 自动剔除冲突/白名单: 3000 条
+# 最终生效规则: 238710 条
+# 更新时间: 2026-12-11 20:33:11 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -10666,6 +10666,7 @@ payload:
   - '+.adtrackers.net'
   - '+.adtrackone.eu'
   - '+.adtracks.com'
+  - '+.adtraction.com'
   - '+.log.adtraction.fail'
   - '+.api.adtrade.com'
   - '+.adtrade.net'
