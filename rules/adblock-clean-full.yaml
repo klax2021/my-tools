@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3003 条
-# 最终生效规则: 238707 条
-# 更新时间: 2026-12-13 18:53:59 UTC
+# 自动剔除冲突/白名单: 3005 条
+# 最终生效规则: 238705 条
+# 更新时间: 2026-12-14 20:30:38 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -69214,8 +69214,6 @@ payload:
   - '+.elonshiba.org'
   - '+.elonte.xyz'
   - '+.elooksjustli.one'
-  - '+.now.eloqua.com'
-  - '+.t.eloqua.com'
   - '+.fund.eloqua.org'
   - '+.automationhipaapod01-app-hs.eloquademos.com'
   - '+.automationhipaapod01-app-trk.eloquademos.com'
