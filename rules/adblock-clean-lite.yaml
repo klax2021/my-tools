@@ -1,8 +1,8 @@
 # 干净广告规则 Lite
 # 规则生成来源: 217heidai-lite + 10007 (精简过滤版)
-# 自动剔除冲突/白名单: 1358 条
-# 最终生效规则: 7122 条
-# 更新时间: 2026-12-14 20:30:38 UTC
+# 自动剔除冲突/白名单: 1357 条
+# 最终生效规则: 7123 条
+# 更新时间: 2026-12-16 00:05:03 UTC
 # ----------------------------------------
 payload:
   - '+.kwflvcdn.000dn.com'
@@ -1156,6 +1156,7 @@ payload:
   - '+.aemetrics.aliexpress.ru'
   - '+.cddp-track.aligames.com'
   - '+.optimus-ads.amap.com.w.alikunlun.com'
+  - '+.acookie.alimama.com'
   - '+.alipansou.com'
   - '+.amdc.alipay.com'
   - '+.collect.alipay.com'
