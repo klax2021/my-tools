@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3165 条
-# 最终生效规则: 238545 条
-# 更新时间: 2026-12-17 10:49:40 UTC
+# 自动剔除冲突/白名单: 3164 条
+# 最终生效规则: 238546 条
+# 更新时间: 2026-12-18 10:23:24 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -162751,6 +162751,7 @@ payload:
   - '+.123p.pokespost.com'
   - '+.pokewilds.com'
   - '+.ads.poki-cdn.com'
+  - '+.v.poki-cdn.com'
   - '+.ads.poki.com'
   - '+.t.poki.io'
   - '+.pokingunprofessionalstatesman.com'
