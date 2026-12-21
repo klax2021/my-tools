@@ -36,13 +36,11 @@
 1250425534-doradztwo.storage.googleapis.com
 1251455968-doradztwo.storage.googleapis.com
 12551-1311572332.cos.ap-shanghai.myqcloud.com
-1oavsblobprodcus350.blob.core.windows.net
 1sapp.com
 2220875948-doradztwo.storage.googleapis.com
 2530276768-doradztwo.storage.googleapis.com
 2g312kn32qfy-1323053341.cos.ap-bangkok.myqcloud.com
 360kuai.com
-37bvsblobprodcus311.blob.core.windows.net
 3975.com
 40017.cn
 4290042901-doradztwo.storage.googleapis.com
@@ -984,7 +982,6 @@ biddr.brealtime.com.cdn.cloudflare.net
 bingads.microsoft.com
 biz.weibo.com
 bjfesdk.douyucdn.cn
-bjh-pixel.cdn.bcebos.com
 bkcommdata.v.qq.com
 blackhole.m.jd.com
 blockadblock.com
@@ -1088,8 +1085,6 @@ cdn1sitescout.edgesuite.net
 cdn3.hentaihand.com
 cee1.iteye.com
 ceshi127722.obs.cn-north-4.myhuaweicloud.com
-ceuswatcab01.blob.core.windows.net
-ceuswatcab02.blob.core.windows.net
 cevanu.ripley.com.pe.cdn.cloudflare.net
 cfg.imtt.qq.com
 cfgc.zztfly.com
@@ -1097,7 +1092,6 @@ cgi.pub.qq.com
 channel.m.163.com
 chat1.jd.com
 chatbot.akbank.com
-cheezwhiz.z9.web.core.windows.net
 chemdraw.com.cn
 citi.bridgetrack.com.edgesuite.net
 cl.canva.com
@@ -1131,7 +1125,6 @@ clientmetrics-pa.googleapis.com
 clienttracing-pa.googleapis.com
 clouderrorreporting.googleapis.com
 cloudflareinsights.com
-cltgtstor001.blob.core.windows.net
 cluster.xhspot.com
 cm.baidu.com
 cm.dmp.360.cn
@@ -1389,8 +1382,6 @@ e.kuaishou.com
 e.mi.com
 e.qq.com
 e.synchronybank.com
-eaus2watcab01.blob.core.windows.net
-eaus2watcab02.blob.core.windows.net
 ebook.meizu.com
 ebook.res.meizu.com
 eclick.baidu.com
@@ -1482,12 +1473,10 @@ experiments.apple.com
 ext.baidu.com
 extlog.snssdk.com
 f.convertkit.com.cdn.cloudflare.net
-faduciwup.z4.web.core.windows.net
 fallback.cstm-ads.nbcuni.com.cdn.cloudflare.net
 fanxing.kugou.com
 fastclick.com.edgesuite.net
 fav.simba.taobao.com
-fc-feed.cdn.bcebos.com
 fcbanking.fmservice.com
 fclick.baidu.com
 fclog.baidu.com
@@ -1551,7 +1540,6 @@ freebitco.in
 freeform-events.apple.com
 freewheel-mtgx-tv.akamaized.net
 frontier.capcutw.us.edgesuite.net
-fsuseaad1.blob.core.windows.net
 functional.events.data.microsoft.com
 fundingchoicesmessages.google.com
 fuseplatform.net
@@ -1597,7 +1585,6 @@ gl.zle.com
 glassbox-hlx-igw.bankofamerica.com
 global-analytics-calling.webex.com
 global-analytics-webexapis-aws.webex.com
-global-staticplat.cdn.bcebos.com
 globalbanking.wolterskluwer.com
 globale-analytics-sdk.global-e.com.cdn.cloudflare.net
 gma.alicdn.com
@@ -1742,7 +1729,6 @@ ingest.appcenter.ms
 ingest.webcol.sdp.peacocktv.com
 ini.update.360safe.com
 insight.ucweb.com
-insitez.blob.core.windows.net
 inskinmedia.com
 install.kugou.com
 instant-e-app-for-campaign.github.io
@@ -2047,7 +2033,6 @@ mini.eastday.com
 mini.hao123.com
 mini2015.qq.com
 miniapp-ad.bj.bcebos.com
-miniapp-ad.cdn.bcebos.com
 miniapp.bilibili.com
 minigame5-normal-hl.zijieapi.com
 minigame5-normal-lq.zijieapi.com
@@ -2069,7 +2054,6 @@ mo.baidu.com
 mo.kugou.com
 moatads.com
 mobads-logs.baidu.com
-mobads-pre-config.cdn.bcebos.com
 mobads.baidu.com
 mobappconfig.securities.eastmoney.com
 mobile-collector.eu01.nr-data.net.cdn.cloudflare.net
@@ -2204,17 +2188,14 @@ omgid.qq.com
 omgmta1.qq.com
 omni.cn.saxobank.com
 omni.synchronybank.com
-omtrdc.net
 online-logger.webapp.163.com
 open.snssdk.com
-open8video.blob.core.windows.net
 openapi-news.meizu.com
 openapi.guanjia.qq.com
 openapi.vip.ptqy.gitv.tv
 openjmacs.m.taobao.com
 openmonitor.alipay-eco.com
 openrcv.baidu.com
-optanon.blob.core.windows.net
 optimize.google.com
 orange-dc.youku.com
 orbit.jd.com
@@ -2772,7 +2753,6 @@ tagtic.cn
 target.bankofamerica.com
 target.microsoft.com
 target.my.com
-targetemsecure.blob.core.windows.net
 tb.events.data.microsoft.com
 tbm.snssdk.com
 tbsone.imtt.qq.com
@@ -2797,7 +2777,6 @@ telemetry.proton.me
 telemetry.urs.microsoft.com
 telemetry.visualstudio.microsoft.com
 temp.163.com
-tenmaxsgads.blob.core.windows.net
 test.activity.windows.com
 test.go.provident.bank
 test.links.emails.br.discoveryplus.com
@@ -3079,8 +3058,6 @@ webstat.ws.126.net
 weishi.baidu.com
 wenku-cms.bj.bcebos.com
 wetelemetry.weixin.qq.com
-weus2watcab01.blob.core.windows.net
-weus2watcab02.blob.core.windows.net
 widget-api.dmm.co.jp
 widget-view.dmm.co.jp
 widget.weibo.com
@@ -3119,7 +3096,6 @@ wxsnsdy.wxs.qq.com
 wxsnsdythumb.wxs.qq.com
 x.jd.com
 x6img.com
-xblgdvrassets3010.blob.core.windows.net
 xdcs-collector.ximalaya.com
 xgapromomanager-pa.googleapis.com
 xifuquan.com
@@ -3151,7 +3127,6 @@ z-lib.id
 z-lib.io
 z.cdp-dev.cnn.com
 zazhipu.com
-zezevibo.z11.web.core.windows.net
 zhanzhang.toutiao.com
 zhihu-web-analytics.zhihu.com
 zks1-ib.msn.com
