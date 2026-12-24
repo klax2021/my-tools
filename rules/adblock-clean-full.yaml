@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3139 条
-# 最终生效规则: 238571 条
-# 更新时间: 2026-12-23 11:14:49 UTC
+# 自动剔除冲突/白名单: 3138 条
+# 最终生效规则: 238572 条
+# 更新时间: 2026-12-24 11:13:28 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -105191,6 +105191,7 @@ payload:
   - '+.insites.be'
   - '+.insitez.blob.core.windows.net'
   - '+.inskinad.com'
+  - '+.inskinmedia.com'
   - '+.insnative.com'
   - '+.inso-gmbh.com'
   - '+.load.abcd.insoleo.store'
