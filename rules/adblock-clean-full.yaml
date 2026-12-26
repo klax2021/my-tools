@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3138 条
-# 最终生效规则: 238572 条
-# 更新时间: 2026-12-24 11:13:28 UTC
+# 自动剔除冲突/白名单: 3136 条
+# 最终生效规则: 238574 条
+# 更新时间: 2026-12-26 10:50:51 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -178125,6 +178125,7 @@ payload:
   - '+.gtm.rootsradicals.berlin'
   - '+.tracking.rootstoremedies.com'
   - '+.rootsweb.com'
+  - '+.rootzaffiliates.com'
   - '+.ads.rootzoo.com'
   - '+.rooxsocdaolal.website'
   - '+.ropeshippingcatchy.com'
@@ -214063,6 +214064,7 @@ payload:
   - '+.ssa.ulive.com'
   - '+.sgtm.ulivihotel.it'
   - '+.ulixes.pl'
+  - '+.ad-api-v01.uliza.jp'
   - '+.analytics-beacon.p.uliza.jp'
   - '+.ulk8je1fv9.com'
   - '+.ulkhtkbqjrtni.website'
