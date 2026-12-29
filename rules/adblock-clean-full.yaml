@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3136 条
-# 最终生效规则: 238574 条
-# 更新时间: 2026-12-28 12:51:59 UTC
+# 自动剔除冲突/白名单: 3135 条
+# 最终生效规则: 238575 条
+# 更新时间: 2026-12-29 12:04:45 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -131611,6 +131611,7 @@ payload:
   - '+.smetrics.mediakademie.de'
   - '+.sta1.mediakortit.fi'
   - '+.mediakraft.se'
+  - '+.a.medialaancdn.be'
   - '+.sentry.medialabtc.it'
   - '+.sst.disneyinconcert.medialane.nl'
   - '+.pv.medialead.de'
