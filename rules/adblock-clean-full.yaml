@@ -1,8 +1,8 @@
 # 干净广告规则 Full
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
-# 自动剔除冲突/白名单: 3136 条
-# 最终生效规则: 238574 条
-# 更新时间: 2026-12-30 11:37:21 UTC
+# 自动剔除冲突/白名单: 3135 条
+# 最终生效规则: 238575 条
+# 更新时间: 2026-12-31 11:58:34 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -192850,6 +192850,7 @@ payload:
   - '+.sst.spanish.hk'
   - '+.ss.spanishsworntranslators.co.uk'
   - '+.adserver.spankaway.com'
+  - '+.analytics.spankbang.com'
   - '+.collector.spankbang.party'
   - '+.analytics.spanked.to'
   - '+.spankmasters.com'
