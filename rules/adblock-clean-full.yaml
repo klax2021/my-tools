@@ -2,7 +2,7 @@
 # 规则生成来源: 217heidai + 10007 (整合过滤版)
 # 自动剔除冲突/白名单: 3135 条
 # 最终生效规则: 238575 条
-# 更新时间: 2027-01-01 12:16:31 UTC
+# 更新时间: 2027-01-02 11:09:57 UTC
 # ----------------------------------------
 payload:
   - '+.0-02.net'
@@ -192687,6 +192687,7 @@ payload:
   - '+.sovrantisplatform.com'
   - '+.sovranvolleysgomari.qpon'
   - '+.sst.sovrledental.com'
+  - '+.sovrn.com'
   - '+.analytic.sovtex.se'
   - '+.sovuyibacinnb.space'
   - '+.ads.soweb.gr'
@@ -192850,7 +192851,6 @@ payload:
   - '+.sst.spanish.hk'
   - '+.ss.spanishsworntranslators.co.uk'
   - '+.adserver.spankaway.com'
-  - '+.analytics.spankbang.com'
   - '+.collector.spankbang.party'
   - '+.analytics.spanked.to'
   - '+.spankmasters.com'
